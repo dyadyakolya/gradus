@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 270.93333 270.93333"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.71891835"
+     inkscape:cx="398.51535"
+     inkscape:cy="561.25984"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#000000;stroke:none;stroke-width:0.645149"
+       id="rect1"
+       width="270.93332"
+       height="270.93332"
+       x="7.1612917e-06"
+       y="-270.93332"
+       transform="scale(1,-1)" />
+    <path
+       style="fill:#e8a33d;fill-opacity:1;stroke:none;stroke-width:0.318"
+       d="M 260.56507,259.15638 95.319714,163.46866 128.4424,128.50583 18.769527,15.888726 172.23793,113.78464 142.79554,148.01141"
+       id="path2"
+       sodipodi:nodetypes="cccccc" />
+    <path
+       style="fill:#999999;stroke:none;stroke-width:0.318"
+       d="m 261.43443,176.62027 -0.36803,-75.81412 -25.76208,-0.73606 -46.73978,-58.148714 21.71376,58.148704 -18.03346,1.10409 -40.07551,44.82445 32.34689,28.7815"
+       id="path3-8"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       style="fill:#ffffff;stroke:none;stroke-width:0.318"
+       d="m 12.013623,98.030996 0.36803,75.814124 25.762084,0.73606 46.73978,58.14871 -21.71376,-58.1487 18.03346,-1.10409 40.075513,-44.82445 -32.346893,-28.781504"
+       id="path3-8-8"
+       sodipodi:nodetypes="cccccccc" />
+  </g>
+</svg>

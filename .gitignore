@@ -1,0 +1,28 @@
+# Android: сборка и кеш
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+android/.idea/
+android/.kotlin/
+*.iml
+.cxx/
+
+# Подпись — никогда не коммитить
+android/keystore/
+android/keystore.properties
+*.jks
+*.keystore
+
+# Готовые сборки: им место в GitHub Releases, а не в репозитории
+dist/
+*.apk
+*.aab
+
+# Временные файлы и логи
+backup/
+shots/
+*.log
+debug-log.txt
+emulator-*.txt
