@@ -19,11 +19,10 @@ $adb = "$sdk\platform-tools\adb.exe"
 $emu = "$sdk\emulator\emulator.exe"
 $serial = 'emulator-5554'
 $avd = 'Medium_Phone_API_36.1'
+$pkg = 'ru.gradus.party'
 
 if (-not $Apk) {
-    $Apk = Get-ChildItem 'C:\ai\holywar\gradus-*-debug.apk' |
-        Sort-Object LastWriteTime -Descending |
-        Select-Object -First 1 -ExpandProperty FullName
+    $Apk = 'C:\ai\holywar\android\app\build\outputs\apk\debug\app-debug.apk'
 }
 Write-Host "APK: $Apk"
 
@@ -53,8 +52,8 @@ Write-Host "booted"
 Start-Sleep -Seconds 4
 
 & $adb -s $serial install -r $Apk 2>&1 | Select-Object -Last 1
-if (-not $KeepData) { & $adb -s $serial shell pm clear com.example.holywar | Out-Null }
-& $adb -s $serial shell am start -n com.example.holywar/.MainActivity | Out-Null
+if (-not $KeepData) { & $adb -s $serial shell pm clear $pkg | Out-Null }
+& $adb -s $serial shell am start -n "$pkg/.MainActivity" | Out-Null
 Start-Sleep -Seconds 6
 
 $proc = Get-Process | Where-Object { $_.MainWindowTitle -like '*Android Emulator*' } | Select-Object -First 1

@@ -65,7 +65,31 @@ object Game {
         "Теперь про личное. Отвечать вслух.",
         "Одна тёплая карточка на выход."
     )
-    val phaseTemps = listOf("0–2", "3–6", "7–9", "10")
+
+    /** Градус фазы считаем по факту: какие карточки реально в неё попали. */
+    var phaseTemps by mutableStateOf(listOf("0–2", "3–6", "6–9", "8–10"))
+        private set
+
+    private val designedTemps = listOf(0..2, 3..6, 6..9, 8..10)
+    private val designedLabels = listOf("0–2", "3–6", "6–9", "8–10")
+
+    /**
+     * Если карточки фазы укладываются в задуманный диапазон — показываем его.
+     * Если нет (например, тёмные вопросы выключены и «На посошок» набралась
+     * чем попало) — показываем реальный разброс температур.
+     */
+    private fun tempLabel(i: Int, cards: List<CardData>): String {
+        if (cards.isEmpty()) return "—"
+        val lo = cards.minOf { it.temp }
+        val hi = cards.maxOf { it.temp }
+        val actual = if (lo == hi) "$hi" else "$lo–$hi"
+        val designed = designedTemps.getOrNull(i)
+        return if (designed != null && cards.all { it.temp in designed }) {
+            designedLabels.getOrNull(i) ?: actual
+        } else {
+            actual
+        }
+    }
 
     val queue: List<CardData> get() = phases.getOrElse(phaseIndex) { emptyList() }
     val card: CardData? get() = queue.getOrNull(index)
@@ -177,6 +201,7 @@ object Game {
         }
 
         phases = if (mode == Mode.EVENING) buildPhases(modePool.toMutableList()) else listOf(modePool)
+        phaseTemps = phases.mapIndexed { i, cards -> tempLabel(i, cards) }
 
         if (mode == Mode.EVENING) {
             stage = Stage.PHASE
