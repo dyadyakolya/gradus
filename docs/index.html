@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Градус — разговорная игра для одного телефона</title>
+<meta name="description" content="Градус — игра в разговоры для компании. Один телефон ходит по кругу, человек читает вопрос и ставит себя на шкале. 167 вопросов, 27 тем. Android, 18+.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0B0B0C;
+    --surface: #17171A;
+    --accent: #E8A33D;
+    --text: #F2F2F0;
+    --dim: #8C8C93;
+    --line: #242428;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+
+  header { text-align: center; }
+  .icon {
+    width: 104px; height: 104px; border-radius: 26px;
+    box-shadow: 0 12px 40px rgba(232,163,61,.18);
+  }
+  h1 { font-size: 40px; margin: 20px 0 6px; font-weight: 600; letter-spacing: .5px; }
+  .tagline { color: var(--text); margin: 0 0 4px; font-size: 19px; }
+  .sub { color: var(--dim); margin: 0; font-size: 15px; }
+
+  .cta { margin: 34px 0 8px; text-align: center; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #17110A;
+    text-decoration: none; font-weight: 700; font-size: 20px;
+    padding: 18px 46px; border-radius: 18px;
+    transition: transform .12s ease, filter .12s ease;
+  }
+  .btn:hover { filter: brightness(1.07); transform: translateY(-1px); }
+  .meta { color: var(--dim); font-size: 14px; margin: 14px 0 0; text-align: center; }
+
+  section { margin-top: 46px; }
+  h2 { font-size: 20px; margin: 0 0 14px; font-weight: 600; }
+  p { color: #D5D5D2; }
+  ol { color: #D5D5D2; padding-left: 22px; }
+  li { margin: 8px 0; }
+  .note {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 14px 16px; color: var(--dim); font-size: 15px;
+  }
+
+  ul.features { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.features li {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 13px 16px; margin: 0;
+  }
+  ul.features b { color: var(--text); }
+  ul.features span { color: var(--dim); }
+
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .shots img {
+    width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block;
+  }
+  @media (max-width: 560px) {
+    .shots { grid-template-columns: repeat(2, 1fr); }
+    h1 { font-size: 34px; }
+  }
+
+  footer {
+    margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--line);
+    color: var(--dim); font-size: 14px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="icon" src="img/icon.png" alt="Градус">
+    <h1>Градус</h1>
+    <p class="tagline">Разговорная игра для одного телефона в руках</p>
+    <p class="sub">167 вопросов, на которых люди расходятся</p>
+  </header>
+
+  <div class="cta">
+    <a class="btn" href="https://github.com/dyadyakolya/gradus/releases/download/v1.0.1/gradus-1.0.1-release.apk">Скачать APK</a>
+    <p class="meta">Android 7.0 и выше · 18+ · 6,6 МБ<br>Без рекламы, покупок и интернета</p>
+  </div>
+
+  <section>
+    <h2>Как установить</h2>
+    <ol>
+      <li>Нажми «Скачать APK» — файл начнёт скачиваться.</li>
+      <li>Открой скачанный файл на телефоне.</li>
+      <li>Android спросит разрешение на установку из этого источника — разреши и нажми «Установить».</li>
+      <li>Play Protect может предупредить про приложение не из магазина — это обычное дело, выбирай «Всё равно установить».</li>
+    </ol>
+    <div class="note">
+      Только Android: версии для iPhone нет и не планируется. Приложение не просит ни одного разрешения и работает без интернета.
+    </div>
+  </section>
+
+  <section>
+    <h2>Что внутри</h2>
+    <ul class="features">
+      <li><b>167 вопросов в 27 темах</b> — <span>деньги, тело, семья, работа, дружба, ревность, границы, смерть.</span></li>
+      <li><b>Четыре фазы</b> — <span>разогрев, холивар, личное, на посошок. Чем дальше, тем острее.</span></li>
+      <li><b>Три режима</b> — <span>«Вечер» на 90 минут, «Шкала» только с ползунком, «Круг» с вопросами вслух.</span></li>
+      <li><b>Свои темы и карточки</b> — <span>с уровнем от 0 до 10, карточка попадает в нужную фазу.</span></li>
+      <li><b>Таймер на карточку</b> — <span>со звуковым сигналом, когда время вышло.</span></li>
+      <li><b>От 2 до 12 человек</b> — <span>двое — уже компания.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Как выглядит</h2>
+    <div class="shots">
+      <img src="img/shot-1.jpg" alt="Главный экран" loading="lazy">
+      <img src="img/shot-2.jpg" alt="Карточка с вопросом" loading="lazy">
+      <img src="img/shot-3.jpg" alt="Список тем" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>Честно</h2>
+    <p>Вопросы бывают неприятными: смерть, тело, измена, насилие. Это не баг, а смысл игры. Любой может пасовать без объяснений, любую карточку можно скрыть навсегда. Если в компании есть те, кому рано, — это не тот вечер.</p>
+    <p>Начать лучше с друзьями. С родственниками — на свой страх и риск: узнаете такое, что будете вспоминать каждый Новый год.</p>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="https://github.com/dyadyakolya/gradus">Исходники на GitHub</a>
+      <a href="https://github.com/dyadyakolya/gradus/releases">Все версии</a>
+      <a href="mailto:nikolay-v-petrov@yandex.ru">nikolay-v-petrov@yandex.ru</a>
+    </div>
+    <p>Собрал один человек, с ИИ. Найдёшь баг — напиши, поправлю.</p>
+  </footer>
+</main>
+</body>
+</html>
